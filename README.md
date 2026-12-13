@@ -5,7 +5,7 @@
 
 ### `~ $ whoami`
 
-**Bosithon**, MIS student, frontend developer and builder. I like fast, beautiful interfaces and problems no one wants to touch.
+**Bosithon**, builder and MIS student. I pick up problems no one wants to touch and keep building until they work.
 
 ### `~ $ fixelect --demo`
 
